@@ -1,0 +1,11 @@
+schema_version: 1
+module_path: knowledge_base
+title: Cat Cafe 架构与工程治理知识库
+scope:
+    - docs/
+    - guides/
+    - sop-definitions/
+source_files: []
+depends_on: []
+related_to:
+    - path: agent_skills

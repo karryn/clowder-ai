@@ -1,0 +1,11 @@
+schema_version: 1
+module_path: dev_tooling
+title: 开发环境编排与运维工具集
+scope:
+    - scripts/
+    - .github/
+    - .claude/
+source_files: []
+depends_on: []
+related_to:
+    - path: desktop_client

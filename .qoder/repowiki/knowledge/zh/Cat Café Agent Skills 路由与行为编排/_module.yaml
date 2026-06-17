@@ -1,0 +1,9 @@
+schema_version: 1
+module_path: agent_skills
+title: Cat Café Agent Skills 路由与行为编排
+scope:
+    - cat-cafe-skills/
+source_files: []
+depends_on: []
+related_to:
+    - path: knowledge_base
